@@ -1,0 +1,57 @@
+# ── Model files (too large for git — use Releases) ──
+*.pkl
+*.pth
+*.pt
+
+# ── Dataset ──
+data/
+Students/
+spectrograms/
+*.wav
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── Virtual environments ──
+venv/
+venv312/
+.venv/
+env/
+ENV/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+*.ipynb_metadata
+
+# ── VS Code ──
+.vscode/
+*.code-workspace
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Outputs ──
+results.txt
+time.txt
+wandb/
+outputs/
+confusion_matrix.png
+training_curves.png
+
+# ── Environment variables ──
+.env
+.env.local
+
+# ── Logs ──
+*.log
+logs/
